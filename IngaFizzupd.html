@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FizzBuzz Generator</title>
+        <link rel="icon" type="image/svg+xml" href="Bowfavicon.svg">
+        <link rel="stylesheet" href="IngaFizzupd.css">
+        <script src="IngaFizzupd.js" defer></script>
+</head>
+
+
+<body>
+       <header>
+        <div class="header-title">
+            <h1>Inga's Girly FizzBuzz Generator</h1>
+        </div>
+        </header>
+
+    <!-- Control panel where the user types numbers and clicks buttons -->
+    <section class="controls">
+        <!-- Input for the first number in the grid -->
+        <div class="input-group">
+            <label for="startVal">Starting Value:</label>
+            <input type="number" id="startVal" value="1" min="1" max="90">
+        </div>
+
+       
+        <div class="input-group">
+            <label for="endVal">Ending Value:</label>
+            <input type="number" id="endVal" value="100" min="10" max="100">
+        </div>
+
+       
+        <div class="input-group">
+            <label for="fizzVal">Fizz Value:</label>
+            <input type="number" id="fizzVal" value="3" min="1">
+        </div>
+
+       
+        <div class="input-group">
+            <label for="buzzVal">Buzz Value:</label>
+            <input type="number" id="buzzVal" value="5" min="1">
+        </div>
+
+        
+        <div class="button-group">
+            <button id="generateBtn" type="button">Generate</button>
+            <button id="surpriseBtn" type="button">Surprise Theme ✨</button>
+            <button id="clearBtn" type="button">Clear All</button>
+        </div>
+    </section>
+
+    <!-- Empty main box where JavaScript will place all the generated tiles -->
+    <main id="container"></main>
+
+</body>
+</html>
